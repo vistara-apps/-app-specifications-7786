@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: hsl(222, 47%, 11%);
+  --text: hsl(210, 40%, 98%);
+  --text-muted: hsl(215, 20%, 65%);
+  --accent: hsl(280, 85%, 60%);
+  --border: hsl(217, 33%, 25%);
+  --danger: hsl(0, 84%, 60%);
+  --primary: hsl(220, 90%, 56%);
+  --success: hsl(142, 76%, 36%);
+  --surface: hsl(221, 39%, 16%);
+  --surface-hover: hsl(221, 39%, 20%);
+  --warning: hsl(38, 92%, 50%);
+  --loop-neon: hsl(320, 100%, 60%);
+  --loop-cosmic: hsl(250, 95%, 65%);
+  --loop-minimal: hsl(0, 0%, 90%);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  overflow-x: hidden;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.loop-glow {
+  filter: drop-shadow(0 0 20px hsla(280, 85%, 60%, 0.4));
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, var(--accent), var(--primary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
